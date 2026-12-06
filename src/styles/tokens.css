@@ -1,0 +1,18 @@
+:root {
+  --oat: #f3ece4;
+  --card: #fbf7f2;
+  --plum: #3e2f52;
+  --plum-soft: #4b3b63;
+  --muted: #6b5f78;
+  --peach: #f0a38a;
+  --lilac: #d6c6ea;
+  --line: #e4d9cd;
+  --border: #d9cbbe;
+  --danger: #9b2c2c;
+
+  --font-body: 'DM Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-display: 'Fraunces', Georgia, serif;
+
+  --safe-top: env(safe-area-inset-top, 0px);
+  --safe-bottom: env(safe-area-inset-bottom, 0px);
+}
