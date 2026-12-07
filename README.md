@@ -46,7 +46,7 @@ GitHub Pages:
 1. Push the repo to GitHub.
 2. Settings, Pages, Source: GitHub Actions.
 3. Settings, Secrets and variables, Actions: add `VITE_SUPABASE_URL` and `VITE_SUPABASE_ANON_KEY` (skip them to deploy in local only mode).
-4. Push to master. The workflow in `.github/workflows/deploy.yml` builds with the right base path and publishes.
+4. Push to main. The workflow in `.github/workflows/deploy.yml` builds with the right base path and publishes.
 
 Cloudflare Pages: connect the repo, build command `npm run build`, output directory `dist`, add the two environment variables. Leave `BASE_PATH` unset.
 
